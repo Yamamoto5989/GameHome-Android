@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Switch
+            android:id="@+id/switch_auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="64dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:text="@string/auto_detect"
+            android:textColor="@color/text"
+            android:textSize="16sp" />
+
+        <Switch
+            android:id="@+id/switch_background"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="64dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:text="@string/background_animation"
+            android:textColor="@color/text"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/row_hidden"
+            style="@style/SettingRow"
+            android:text="@string/hidden_title" />
+
+        <TextView
+            android:id="@+id/row_rescan"
+            style="@style/SettingRow"
+            android:text="@string/rescan" />
+
+        <TextView
+            android:id="@+id/row_about"
+            style="@style/SettingRow"
+            android:text="@string/about" />
+    </LinearLayout>
+</ScrollView>

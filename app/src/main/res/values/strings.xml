@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameHome</string>
+    <string name="add">追加</string>
+    <string name="add_title">アプリを追加</string>
+    <string name="settings">設定</string>
+    <string name="empty_home">表示するアプリがありません。\n「アプリを追加」から登録してください。</string>
+    <string name="menu_hide">アプリを非表示にする</string>
+    <string name="menu_info">アプリ情報を表示する</string>
+    <string name="launch_failed">%1$s を起動できませんでした</string>
+    <string name="info_failed">アプリ情報を開けませんでした</string>
+    <string name="status_added">追加済み</string>
+    <string name="status_hidden">非表示中</string>
+    <string name="added_toast">%1$s を追加しました</string>
+    <string name="no_apps">アプリが見つかりません</string>
+    <string name="hidden_title">非表示アプリの管理</string>
+    <string name="no_hidden">非表示のアプリはありません</string>
+    <string name="restore">再表示</string>
+    <string name="auto_detect">ゲームを自動検出する</string>
+    <string name="background_animation">背景を動かす</string>
+    <string name="rescan">アプリ一覧を再スキャン</string>
+    <string name="scanning">スキャン中…</string>
+    <string name="scan_done">スキャン完了：アプリ %1$d 件（うちゲーム %2$d 件）</string>
+    <string name="about">GameHomeについて</string>
+    <string name="about_message">GameHome %1$s\n\nゲームをまとめて起動するためのアプリです。ホームアプリは変更しません。</string>
+</resources>
